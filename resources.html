@@ -186,6 +186,20 @@
         @media (max-width: 900px) { .dl-grid { grid-template-columns: repeat(2, 1fr); } #commonwealth .dl-grid, #gates-cambridge .dl-grid { grid-template-columns: repeat(2, minmax(0, 260px)); } #csc-shared .dl-card, #wht .dl-card { flex-basis: 45%; } }
         @media (max-width: 480px) { .dl-grid { grid-template-columns: 1fr; } #commonwealth .dl-grid, #gates-cambridge .dl-grid { grid-template-columns: minmax(0, 260px); } #csc-shared .dl-card, #wht .dl-card { flex-basis: 100%; } }
 
+        .conv-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 24px; }
+        .conv-card {
+            display: flex; flex-direction: column; text-align: left; background: #fff; border: 1px solid var(--border);
+            border-top: 3px solid var(--gold, #c9a84c); border-radius: 4px; padding: 18px 16px; flex: 0 1 320px;
+            text-decoration: none; transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .conv-card:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(15,30,53,0.12); }
+        .conv-kicker { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold, #c9a84c); margin-bottom: 10px; }
+        .conv-title { font-size: 0.92rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; line-height: 1.35; }
+        .conv-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.55; margin-bottom: 16px; flex: 1; }
+        .conv-link { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--blue); padding-top: 12px; border-top: 1px solid var(--border); }
+        .conv-card:hover .conv-link { text-decoration: underline; }
+        @media (max-width: 480px) { .conv-card { flex-basis: 100%; } }
+
         /* MORE COLLECTIONS PLACEHOLDER */
         .more-collections { max-width: 1100px; margin: 0 auto; padding: 40px 24px; text-align: center; }
         .more-collections p { font-size: 0.86rem; color: var(--muted); }
@@ -666,6 +680,21 @@
         <div class="video-embed">
             <iframe src="https://www.youtube.com/embed/R2qBoAKemM0?si=1dieQYhdWMmdm5jL" title="Unlocking the Commonwealth Shared Scholarship | Tips from Real Scholars | The Application Lab" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
         </div>
+
+        <div class="conv-grid">
+            <a class="conv-card" href="https://www.linkedin.com/pulse/how-zoology-graduate-won-commonwealth-shared-scholarship-j76fe/" target="_blank" rel="noopener">
+                <span class="conv-kicker">Scholar Conversation</span>
+                <span class="conv-title">How a Zoology Graduate Won a Commonwealth Shared Scholarship to Study at Bristol</span>
+                <span class="conv-desc">In conversation with Ayushmita Samal on the essays, the development impact statement and the tool behind every draft.</span>
+                <span class="conv-link">Read on LinkedIn →</span>
+            </a>
+            <a class="conv-card" href="https://www.linkedin.com/pulse/from-application-award-fariss-commonwealth-shared-scholarship-5ziie/" target="_blank" rel="noopener">
+                <span class="conv-kicker">Scholar Conversation</span>
+                <span class="conv-title">From Application to Award: Faris's Commonwealth Shared Scholarship Journey to Cambridge</span>
+                <span class="conv-desc">In conversation with Faris on writing the Shared form while working full-time, and how mentorship shaped the story.</span>
+                <span class="conv-link">Read on LinkedIn →</span>
+            </a>
+        </div>
     </div>
     </div>
 </details>
@@ -749,7 +778,7 @@
         <h3>Prefer to Hear It From the Scholars Themselves?</h3>
         <p>These guides cover the technique. This webinar covers the experience: current Gates Cambridge Scholars walk through what actually worked in their own applications, hosted by The Application Lab.</p>
         <div class="video-embed">
-            <iframe src="https://www.youtube.com/embed/Ph7k2rNKy2c?si=6J0kJo6tiPZA2WHP" title="Demystifying the Gates Cambridge Scholarship Webinar | Tips from Current Scholars at Cambridge" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+            <iframe src="https://www.youtube.com/embed/t77JyuoXJvc?si=vq6q7m1sQjxGYw2B" title="Demystifying the Gates Cambridge Scholarship Webinar | Tips from Current Scholars at Cambridge" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
         </div>
     </div>
     </div>
